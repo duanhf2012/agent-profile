@@ -14,7 +14,7 @@
 1. 克隆本仓库：
 
    ```
-   git clone https://github.com/<你的用户名>/agent-profile ~/.zcode/profile
+   git clone https://github.com/duanhf2012/agent-profile ~/.zcode/profile
    ```
 
 2. 创建用户级全局指令 `~/.zcode/AGENTS.md`（本机所有项目自动加载），内容：
