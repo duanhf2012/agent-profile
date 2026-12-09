@@ -37,6 +37,18 @@
 
 3. （可选）启用 `/distill` 命令：把 `commands/distill.md` 复制到 `~/.zcode/commands/distill.md`。
 
+## 接入其它 AI 工具（Codex / Claude Code）
+
+画像仓库只有一份，任何支持"用户级全局指令文件"的工具都能接，不用复制仓库：
+
+| 工具 | 全局指令文件位置 | 接法 |
+|---|---|---|
+| ZCode | `~/.zcode/AGENTS.md` | 已接好 |
+| Codex CLI | `~/.codex/AGENTS.md`（老版本为 `~/.codex/instructions.md`） | 写入"新机器恢复"第 2 步的同一份模板 |
+| Claude Code | `~/.claude/CLAUDE.md` | 同上 |
+
+目录名 `~/.zcode/profile` 只是位置习惯，其它工具的指针照写这个路径即可。多工具指向同一份画像：谁沉淀都写进同一处，"push 前经本人确认"的闸对所有工具生效。
+
 ## 维护
 
 - AI 在任务收尾按 DISTILL.md 自动更新并本地提交；**push 前必须经本人确认**。
