@@ -23,7 +23,7 @@
    # 全局个人协作约定（所有项目生效）
 
    ## 个人工程画像
-   - 画像仓库位于 `~/.zcode/profile/`（Git 仓库，GitHub 私库 agent-profile）。
+   - 画像仓库位于 `~/.zcode/profile/`（Git 仓库，远端 GitHub agent-profile）。
    - 每次会话开始处理任务前，读取一次 `~/.zcode/profile/PROFILE.md`，按其中的原则与风格协作。
    - 画像只放跨项目持久的个人偏好/原则/风格；项目专属事实写入各项目自己的记忆库，不进画像仓库。
 
